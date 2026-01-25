@@ -337,4 +337,7 @@ if __name__ == "__main__":
     print("  - models/training_history.json")
     print("  - models/training_plot.png")
     print("  - models/test_results.png")
+
     print("\n🚀 Use 'backend_dashboard.py' to run the U-Net API")
+    IMAGE_DIR = "dataset/images"
+    MASK_DIR = "dataset/masks"
